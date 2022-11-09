@@ -29,6 +29,10 @@
 #### Data Structures
 <!-- Are there new data structures we need? -->
 
+### Details specific for TorchScript Support 
+
+### Details specific for FX support 
+
 ## Implementation Phases
 
 ### Prototype
