@@ -35,16 +35,16 @@
 
 ## Implementation Phases
 
-### Prototype
+### Prototype - <T-Shirt Size Estimate>
 <!-- What is needed to be implemented to run experiments with this feature concept --> 
 
-### MVP `(<TARGET RELEASE VERSION>)`
+### MVP `(<TARGET RELEASE VERSION>)` <T-Shirt Size Estimate>
 <!-- What is the most limited version of this feature that can be shipped in a minor release with reasonable level of code quality --> 
 
-### Extension Phase 1 `(<TARGET RELEASE VERSION>)`
+### Extension Phase 1 `(<TARGET RELEASE VERSION>)` <T-Shirt Size Estimate>
 <!-- What would the next set of capabilities added to this feature be --> 
 
-### Extension Phase 2 `(<TARGET RELEASE VERSION>)`
+### Extension Phase 2 `(<TARGET RELEASE VERSION>)` <T-Shirt Size Estimate>
 <!-- What would the next set of capabilities added to this feature be --> 
 
 ```
